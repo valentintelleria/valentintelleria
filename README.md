@@ -1,10 +1,8 @@
 # ¡Hola! 👋
 
-Soy **Lucas Valentin Telleria**.
+Soy **Lucas Valentin Telleria**, estudiante de Programación en la Universidad Nacional de Hurlingham (UNAHUR).
 
-🎓 Estudiante de Programación en la Universidad Nacional de Hurlingham (UNAHUR).
-
-Me interesa el desarrollo de software y utilizo GitHub para organizar y compartir parte de mi trabajo mientras continúo aprendiendo.
+Me interesa el desarrollo de software y utilizo GitHub para compartir repositorios públicos y documentar mi aprendizaje.
 
 📍 Argentina
 
