@@ -1,5 +1,5 @@
 
-# ¡Hola! 👋 Soy Lucas Valentin Telleria
+# ¡Hola! 👋
 
 Soy **Técnico Universitario en Programación** por la Universidad Nacional de Hurlingham (UNAHUR) y actualmente estudio la **Licenciatura en Informática** en la misma institución.
 
@@ -43,8 +43,14 @@ Me interesa el desarrollo de software, la tecnología y la resolución de proble
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 
+## 💻 Proyectos
+
+Estos son algunos de los proyectos en los que participé durante mi formación:
+
+- **Anti-Social Net:** aplicación web de red social desarrollada en equipo. Participé en tareas de frontend y backend, trabajando con Node.js, Express, MongoDB, Redis y React.
+- **GordosPS2:** proyecto grupal de comercio electrónico desarrollado con React y JavaScript, con catálogo de productos, carrito de compras y funcionalidades de compra.
+
 ## 📫 Contacto
 
 - **LinkedIn:** [Lucas Valentin Telleria](https://www.linkedin.com/in/lucasvalintelleria)
-- **GitHub:** [@valentintelleria](https://github.com/valentintelleria)
-- **Email:** valentintelleria90@gmail.com
+- **Email:** [valentintelleria90@gmail.com](mailto:valentintelleria90@gmail.com)
